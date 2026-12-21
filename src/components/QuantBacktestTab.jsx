@@ -285,7 +285,7 @@ export default function QuantBacktestTab({ availableTickers, rawMarketData }) {
                                 <option value="quantScore">Quant Score (0-100)</option>
                                 {aiFormula && <option value="aiScore" className="text-emerald-400 font-bold">AI Model Score (Optimum)</option>}
                                 <option value="rsDelta">RS Delta (1-Day Slope %)</option>
-                                <option value="rs">Relative Strength (1x-3x)</option>
+                                <option value="rs">Relative Strength (Ratio)</option>
                                 <option value="vcp">VCP Status (0=None, 3=High)</option>
                                 <option value="rVol">RVol (50-Day Avg)</option>
                                 <option value="priceChangeOverAdr">Daily Move / ADR ($ Ratio)</option>
